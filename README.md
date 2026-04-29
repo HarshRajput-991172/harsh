@@ -1,115 +1,88 @@
-<h1 align="center">Hi 👋, I'm Harsh Singh Pundhir</h1>
-<h3 align="center">Aspiring Data Analyst | Business Intelligence | Data-Driven Problem Solver</h3>
+# 👋 Hi, I'm Harsh Singh Pundhir
 
-<p align="center">
-📍 Noida, India &nbsp;|&nbsp; 🎓 Graduation: 2026 <br>
-📊 Target Role: Data Analyst / Business Analyst
-</p>
+🎯 **Aspiring Data Analyst | Software Engineer | Data-Driven Problem Solver**  
+📍 Noida, India  
+🎓 B.Tech AI & DS (2023–2026)  
 
 ---
 
-## 👨‍💻 Professional Summary
-
-Final-year undergraduate with hands-on experience in **Data Analytics, Visualization, SQL, and Python**.  
-Skilled in transforming raw data into **actionable business insights** through dashboards, reports, and analytical models.  
-Actively preparing for **entry-level Data Analyst roles** in service-based and analytics-driven organizations.
+## 👨‍💻 About Me
+Motivated Computer Science student with experience in **Python, SQL, and Data Analytics**.  
+Skilled in problem-solving, application development, and working with real-world datasets.  
 
 ---
 
-## 🧠 Core Skills
+## 🧠 Skills & Tools
 
-### Data Analytics & BI
-- Power BI (DAX, Data Modeling, Interactive Dashboards)
-- Microsoft Excel (Advanced Formulas, Pivot Tables, KPI Dashboards)
+### 💻 Programming
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white)
 
-### Programming & Databases
-- Python (Pandas, NumPy, Matplotlib, Seaborn)
-- SQL (Joins, Subqueries, Window Functions)
+### 🌐 Web Development
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
 
-### Statistics & ML Basics
-- Descriptive & Inferential Statistics
-- Regression & Classification Models
-- Feature Engineering, Model Evaluation
+### 🗄️ Databases
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+
+### 📊 Data & BI Tools
+![Power BI](https://img.shields.io/badge/PowerBI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
+
+### 📚 Libraries
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/ScikitLearn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
+
+### ⚙️ Tools
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VSCode-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
 
 ---
 
-## 🛠️ Tools & Technologies
-
-<p align="left">
-  <img src="https://img.icons8.com/color/64/power-bi.png" />
-  <img src="https://img.icons8.com/color/64/ms-excel.png" />
-  <img src="https://img.icons8.com/color/64/python.png" />
-  <img src="https://img.icons8.com/ios-filled/64/4479ff/sql.png" />
-</p>
+## 💼 Experience
+**Software Engineer Trainee – HBEONLABS**  
+- Worked with real-world datasets using Python  
+- Debugging, testing, and optimization  
+- Clean coding & team collaboration  
 
 ---
 
 ## 📂 Projects
 
-### 🏠 House Price Prediction (Machine Learning)
-- Developed a regression model to predict house prices
-- Conducted EDA, handled missing values, and feature selection
-- Evaluated model using RMSE and R² score  
-**Tech Stack:** Python, Pandas, Scikit-learn
+### 🏠 House Price Prediction
+- Regression model (R² = 0.82)  
+- EDA & feature engineering  
+- Deployed using Streamlit  
 
 ---
 
-### 🛒 Blinkit Sales Analytics Dashboard (Power BI)
-- Built an interactive dashboard to track sales, revenue, and KPIs
-- Identified category-wise performance and growth trends
-- Designed visuals for business decision-making  
-**Tech Stack:** Power BI, Excel
+### 🛒 Blinkit Sales Dashboard
+- Built Power BI dashboard  
+- KPI analysis & insights  
 
 ---
 
-## 💼 Internship Experience
-
-### Data Analyst Intern – HBEONLABS
-- Cleaned and analyzed structured datasets
-- Created dashboards and analytical reports for internal teams
-- Improved reporting accuracy and efficiency
+### 🤟 Sign Language Detection App
+- CNN model using TensorFlow  
+- Real-time Android integration  
 
 ---
 
-## 📜 Certifications
-
-- Data Analytics with Python
-- Power BI & Excel for Data Analysis
-- Statistics for Data Science
-
----
-
-## 📊 GitHub Stats (Optional but Professional)
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=HarshRajput-991172&show_icons=true&theme=default" />
-</p>
+### 🎵 Spotify Clone
+- Responsive UI  
+- Music controls using JavaScript  
 
 ---
 
 ## 📫 Contact
-
-<p align="left">
-  <a href="mailto:hsp030704@gmail.com">
-    <img src="https://img.icons8.com/color/48/gmail-new.png"/>
-  </a>
-  <a href="https://www.linkedin.com/in/harshsinghpundhir/">
-    <img src="https://img.icons8.com/color/48/linkedin.png"/>
-  </a>
-  <a href="https://github.com/HarshRajput-991172">
-    <img src="https://img.icons8.com/glyph-neue/48/github.png"/>
-  </a>
-</p>
-
-📧 **Email:** hsp030704@gmail.com  
-💼 **LinkedIn:** linkedin.com/in/harshsinghpundhir  
-🧑‍💻 **GitHub:** github.com/HarshRajput-991172  
+📧 Email: hsp030704@gmail.com  
+💼 LinkedIn: linkedin.com/in/harshsinghpundhir  
+🧑‍💻 GitHub: github.com/HarshRajput-991172  
 
 ---
 
-## 🎯 Career Objective
-
-```text
-To secure an entry-level Data Analyst role where I can apply
-analytics, visualization, and problem-solving skills to
-support data-driven business decisions.
+⭐ *Thanks for visiting my profile!*
